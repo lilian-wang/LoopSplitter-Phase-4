@@ -181,7 +181,7 @@ function syncToServer() {
     DOM.serverResult.classList.remove('success', 'error');
     DOM.serverResult.textContent = '';
 
-    fetch(`http://goldtop.hopto.org/save/${StudentId}`, {
+    fetch(`https://goldtop.hopto.org/save/${StudentId}`, {
         method: 'POST',
         headers: {
             'Content-Type': 'application/json'
@@ -213,7 +213,7 @@ function loadFromServer() {
     DOM.serverResult.classList.remove('success', 'error');
     DOM.serverResult.textContent = '';
 
-    fetch(`http://goldtop.hopto.org/load/${StudentId}`)
+    fetch(`https://goldtop.hopto.org/load/${StudentId}`)
     .then(response => {
         if (!response.ok) {
             throw new Error('Non-200 response');
